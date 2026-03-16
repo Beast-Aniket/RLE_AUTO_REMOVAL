@@ -1,0 +1,21 @@
+** GEN OF SRNO
+
+TSR=0
+USE BS6MRK
+INDE ON STR(coll_no,4)+ str(seat_no,8) TO CLST
+
+SET FILTER TO FREM = '    ' .AND. RSLT $ ('DISP') .AND. RES=SPACE(3) 
+*****
+  GO TOP
+
+
+*******
+DO WHILE .NOT. EOF()
+TSR=TSR+1
+REPL PCNO WITH TSR
+SKIP
+
+ENDDO
+
+
+

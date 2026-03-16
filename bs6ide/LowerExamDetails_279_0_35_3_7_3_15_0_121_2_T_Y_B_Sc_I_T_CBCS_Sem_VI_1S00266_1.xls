@@ -1,0 +1,7004 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ss:Workbook xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+<ss:Styles>
+<ss:Style ss:ID="1">
+<ss:Alignment ss:Horizontal="Left" />
+<ss:Font ss:Bold="1" />
+</ss:Style>
+<ss:Style ss:ID="2">
+<ss:Alignment ss:Horizontal="Right" />
+</ss:Style>
+<ss:Style ss:ID="3">
+<ss:Alignment ss:Horizontal="Center" />
+</ss:Style>
+</ss:Styles>
+<ss:Worksheet ss:Name="C__DU_Windows_Services_MUM_Windows_Services_ExamDownloads_LowerExamData_0_35_LowerExamDetails_279_0_35_3_7_3_15_0_121_2_T_Y_B_Sc_I_T_CBCS_Sem_VI_1S00266_1_xls_1">
+<ss:Table>
+<ss:Column ss:AutoFitWidth="0" ss:Width="102" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="102" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="174" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="72" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="90" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="168" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="162" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="42" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="54" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="48" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="114" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="60" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="108" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="102" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="84" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="108" />
+<ss:Column ss:AutoFitWidth="0" ss:Width="180" />
+<ss:Row ss:StyleID="1">
+<ss:Cell ss:MergeAcross="15">
+<ss:Data ss:Type="String">Exam Event: Second Half-2025</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row ss:StyleID="1">
+<ss:Cell ss:MergeAcross="15">
+<ss:Data ss:Type="String">Course: B.Sc. I.T.(with Credits)</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row ss:StyleID="1">
+<ss:Cell ss:MergeAcross="15">
+<ss:Data ss:Type="String">Course Part: T.Y. B.Sc. I.T. CBCS</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row ss:StyleID="1">
+<ss:Cell ss:MergeAcross="15">
+<ss:Data ss:Type="String">Course Part Term: Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row ss:StyleID="1">
+<ss:Cell ss:MergeAcross="15">
+<ss:Data ss:Type="String"> </ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row ss:StyleID="1">
+<ss:Cell>
+<ss:Data ss:Type="String">College Code</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">College Name</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">CURRENT Course Part Term</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Seat NO</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PRN Number</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">NameAsQualExamMarkSheet</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">LOWER Course part Term</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">EC</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SGPA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">EGP</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Marks_Obtained</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">GRADE</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">RESULT Status</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">DATE Created</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">USER Name</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">DATE Modified</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Mode OF RESULT DATA Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500015</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900000825</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KALE KOMAL MANOJ MOHINI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">184.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">577</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:10 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:26 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500015</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900000825</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KALE KOMAL MANOJ MOHINI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">174.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">521</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:34:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:49:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500015</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900000825</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KALE KOMAL MANOJ MOHINI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.10</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">182.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">537</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500015</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900000825</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KALE KOMAL MANOJ MOHINI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">174.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">517</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500033</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900010286</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">FAGE LAXMI BABAN BANSHILA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.50</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">190.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">592</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:10 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:26 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500033</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900010286</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">FAGE LAXMI BABAN BANSHILA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">158.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">490</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:34:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:49:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500033</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900010286</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">FAGE LAXMI BABAN BANSHILA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">172.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">506</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500033</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900010286</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">FAGE LAXMI BABAN BANSHILA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">176.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">530</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500007</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900012424</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MAISHE VIVEK MAHADEO SHAILA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">186.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">620</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:10 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:26 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500007</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900012424</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MAISHE VIVEK MAHADEO SHAILA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">184.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">556</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:34:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:49:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500007</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900012424</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MAISHE VIVEK MAHADEO SHAILA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">176.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">540</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500007</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900012424</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MAISHE VIVEK MAHADEO SHAILA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">186.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">573</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500036</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900014984</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MAURYA RAHUL ACHCHHELAL PUSHPADEVI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.50</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">190.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">619</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:10 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:26 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500036</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900014984</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MAURYA RAHUL ACHCHHELAL PUSHPADEVI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.40</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">168.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">528</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:34:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:49:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500036</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900014984</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MAURYA RAHUL ACHCHHELAL PUSHPADEVI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.10</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">182.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">535</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500036</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900014984</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MAURYA RAHUL ACHCHHELAL PUSHPADEVI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.50</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">190.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">575</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500019</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900015515</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KAMBLE PRACHI DEEPAK REKHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">186.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">608</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:10 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:26 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500019</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900015515</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KAMBLE PRACHI DEEPAK REKHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.50</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">170.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">524</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:34:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:49:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500019</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900015515</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KAMBLE PRACHI DEEPAK REKHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">178.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">530</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500019</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900015515</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KAMBLE PRACHI DEEPAK REKHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.40</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">188.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">568</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500003</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900032533</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">HARWANDE VIKRANT NANDKISHOR SUVARNA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">192.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">600</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:10 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:26 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500003</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900032533</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">HARWANDE VIKRANT NANDKISHOR SUVARNA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">160.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">510</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:34:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500003</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900032533</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">HARWANDE VIKRANT NANDKISHOR SUVARNA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">176.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">517</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500003</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900032533</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">HARWANDE VIKRANT NANDKISHOR SUVARNA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.40</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">168.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">518</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500012</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900038696</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SURVE VAIBHAV VISHWAS NEELA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">180.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">575</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:10 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:26 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500012</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900038696</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SURVE VAIBHAV VISHWAS NEELA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">158.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">509</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/20/2022 3:16:34 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500012</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900038696</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SURVE VAIBHAV VISHWAS NEELA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">172.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">509</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500012</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900038696</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SURVE VAIBHAV VISHWAS NEELA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.10</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">182.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">544</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500016</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900044511</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PAWAR YASH RAVI VRUSHALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">152.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">503</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:10 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:26 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500016</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900044511</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PAWAR YASH RAVI VRUSHALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">156.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">470</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:34:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:49:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500016</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900044511</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PAWAR YASH RAVI VRUSHALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.10</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">162.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">474</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500016</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900044511</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PAWAR YASH RAVI VRUSHALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">178.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">538</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500047</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900059224</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PAWAR SAMEER SHYAM VAISHALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.40</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">168.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">503</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:10 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500047</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900059224</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PAWAR SAMEER SHYAM VAISHALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">154.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">464</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">AB</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6/8/2023 4:28:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500047</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900059224</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PAWAR SAMEER SHYAM VAISHALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.50</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">170.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">505</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500047</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900059224</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PAWAR SAMEER SHYAM VAISHALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">166.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">479</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500011</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900060734</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHIRTODE GANESH SHANKAR ASHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.40</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">168.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">535</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:10 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/23/2021 5:38:26 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500011</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900060734</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHIRTODE GANESH SHANKAR ASHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">140.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">462</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/23/2021 4:34:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500011</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900060734</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHIRTODE GANESH SHANKAR ASHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">178.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">545</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500011</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2020027900060734</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHIRTODE GANESH SHANKAR ASHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">178.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">542</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500017</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900028722</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JADHAV NARENDRA DIPAK DIPALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">184.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">592</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/20/2022 1:17:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/20/2022 3:09:38 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500017</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900028722</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JADHAV NARENDRA DIPAK DIPALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">178.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">571</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 3:17:22 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 3:18:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500017</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900028722</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JADHAV NARENDRA DIPAK DIPALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">156.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">459</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">12/3/2024 2:58:27 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">12/3/2024 2:58:39 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500017</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900028722</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JADHAV NARENDRA DIPAK DIPALI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">144.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">440</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:44:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:45:59 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500043</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900033537</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHAIKH ZAIYANA MOHAMMAD SAQIB UZMA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.10</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">182.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">572</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/20/2022 1:17:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500043</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900033537</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHAIKH ZAIYANA MOHAMMAD SAQIB UZMA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.10</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">182.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">569</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 3:17:22 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500043</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900033537</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHAIKH ZAIYANA MOHAMMAD SAQIB UZMA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">138.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">419</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/27/2024 12:54:09 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/27/2024 12:55:54 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500043</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900033537</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHAIKH ZAIYANA MOHAMMAD SAQIB UZMA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">146.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">460</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/27/2024 1:21:12 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500010</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900036377</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHAIKH MOHD ABID MOHD ESTIYAK RUKSANA PARVEEN</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">174.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">538</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/20/2022 1:17:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/20/2022 3:09:38 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500010</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900036377</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHAIKH MOHD ABID MOHD ESTIYAK RUKSANA PARVEEN</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">176.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">526</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 3:17:22 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 3:18:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500010</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900036377</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHAIKH MOHD ABID MOHD ESTIYAK RUKSANA PARVEEN</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">152.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">460</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2/28/2025 5:46:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500010</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900036377</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHAIKH MOHD ABID MOHD ESTIYAK RUKSANA PARVEEN</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">154.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">476</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:44:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500034</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900044237</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JADHAV ARUN DEVRAM CHANDRABHAGA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">146.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">435</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 2:20:43 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 3:46:13 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500034</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900044237</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JADHAV ARUN DEVRAM CHANDRABHAGA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">166.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">485</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 3:17:22 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 3:18:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500034</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900044237</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JADHAV ARUN DEVRAM CHANDRABHAGA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">154.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">425</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">11/30/2024 11:22:50 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">11/30/2024 11:22:57 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500034</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900044237</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JADHAV ARUN DEVRAM CHANDRABHAGA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.40</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">128.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">429</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:44:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500030</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900045411</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">POOJARY ROSHAN VENKATESH RATNA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">178.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">550</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/20/2022 1:17:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/20/2022 3:09:38 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500030</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900045411</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">POOJARY ROSHAN VENKATESH RATNA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">166.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">509</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6/8/2023 4:28:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500030</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900045411</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">POOJARY ROSHAN VENKATESH RATNA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">114.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">340</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 4:23:22 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 4:24:20 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500030</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900045411</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">POOJARY ROSHAN VENKATESH RATNA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">136.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">398</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">AB</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:44:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500046</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900082657</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">BALEKAR SAURABH SURESH RASHMI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.50</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">170.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">506</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/14/2022 4:57:54 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/14/2022 5:03:26 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500046</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900082657</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">BALEKAR SAURABH SURESH RASHMI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">164.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">497</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500037</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900083154</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">RAJDEV MANALI DATTATRAYA VANDANA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">176.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">527</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500037</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900083154</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">RAJDEV MANALI DATTATRAYA VANDANA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.10</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">182.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">588</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500022</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900088646</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KUMAR ANIL CHURAMAN YADAV RUKMANI DEVI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">156.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">451</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500022</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900088646</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KUMAR ANIL CHURAMAN YADAV RUKMANI DEVI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">154.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">461</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500004</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900093423</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JOSHI HERAMB VIDYADHAR VANDANA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">184.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">561</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500004</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900093423</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JOSHI HERAMB VIDYADHAR VANDANA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.40</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">188.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">593</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500002</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900095325</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">CHOUKE GOUTAM LAXMAN INDUBAI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.40</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">168.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">501</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500002</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900095325</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">CHOUKE GOUTAM LAXMAN INDUBAI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">172.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">525</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500044</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900107715</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">DOSHI SIDDHI DEEPAK URMILA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">164.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">478</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500044</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900107715</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">DOSHI SIDDHI DEEPAK URMILA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">180.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">546</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500014</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900108073</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JADHAV ANIKET HEMANT LATA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">164.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">503</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 4:23:22 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500014</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900108073</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JADHAV ANIKET HEMANT LATA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">146.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">444</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:52:31 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:53:57 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500001</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900126747</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">BHUIMBAR VIDYA PANDIT SINDHUTAI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">172.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">489</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500001</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900126747</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">BHUIMBAR VIDYA PANDIT SINDHUTAI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">176.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">528</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500023</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900128352</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MOHITE VINAYAK MARUTI SUNANDA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">176.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">548</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/20/2022 1:17:06 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/20/2022 3:09:38 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500023</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900128352</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MOHITE VINAYAK MARUTI SUNANDA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">176.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">533</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 3:17:22 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 3:18:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500023</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900128352</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MOHITE VINAYAK MARUTI SUNANDA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.40</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">148.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">435</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:06:17 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:06:42 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500023</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900128352</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">MOHITE VINAYAK MARUTI SUNANDA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.10</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">162.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">459</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:13:18 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:13:53 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500032</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900128866</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">BANGI ABDUL RAZIQ MOHD NAVEED NILOFARJAHAN</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">184.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">549</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500032</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900128866</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">BANGI ABDUL RAZIQ MOHD NAVEED NILOFARJAHAN</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">178.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">543</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500021</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900130656</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KOTHARI AAYUSHI CHETAN PRITI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">172.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">527</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500021</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900130656</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KOTHARI AAYUSHI CHETAN PRITI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">178.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">554</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6/8/2023 4:44:36 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500038</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900131095</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KAMBLE GANESH YASHWANT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.40</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">168.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">476</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:09:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/6/2022 5:10:57 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500038</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2021027900131095</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KAMBLE GANESH YASHWANT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">164.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">488</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:04:32 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9/15/2022 5:06:35 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500029</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900015935</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JUNDARE HASANAT ABDUL HAMID ALIYA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">166.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">492</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 2:20:43 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 3:46:13 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500029</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900015935</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JUNDARE HASANAT ABDUL HAMID ALIYA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">160.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">485</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">11/24/2023 3:30:07 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500029</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900015935</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JUNDARE HASANAT ABDUL HAMID ALIYA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">158.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">466</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/2/2024 11:29:13 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/2/2024 11:29:24 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500029</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900015935</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JUNDARE HASANAT ABDUL HAMID ALIYA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">174.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">524</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:44:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500039</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900023142</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">HARIJAN RAVINDRAKUMAR JAWAHARLAL KAVITA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">136.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">422</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 2:20:43 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 3:46:13 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500039</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900023142</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">HARIJAN RAVINDRAKUMAR JAWAHARLAL KAVITA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.50</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">170.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">519</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">11/24/2023 3:30:07 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500039</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900023142</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">HARIJAN RAVINDRAKUMAR JAWAHARLAL KAVITA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">144.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">427</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/2/2024 11:29:13 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500039</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900023142</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">HARIJAN RAVINDRAKUMAR JAWAHARLAL KAVITA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">146.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">434</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:52:31 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:53:57 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500006</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900030931</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KHAN ZAIBA SADAF MOHD FAIYAZ AAYSHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">166.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">491</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 2:20:43 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 3:46:13 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500006</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900030931</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KHAN ZAIBA SADAF MOHD FAIYAZ AAYSHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">152.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">470</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2/28/2025 4:44:22 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500006</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900030931</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KHAN ZAIBA SADAF MOHD FAIYAZ AAYSHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">138.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">423</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/27/2024 12:54:09 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500006</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900030931</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KHAN ZAIBA SADAF MOHD FAIYAZ AAYSHA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">154.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">444</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:13:18 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:13:53 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500028</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900032992</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SURYAVANSHI ROHINI RAJKUMAR KAVITA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">172.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">498</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1/11/2024 12:49:31 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1/11/2024 12:51:11 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500028</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900032992</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SURYAVANSHI ROHINI RAJKUMAR KAVITA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">152.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">467</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/27/2024 12:45:59 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/27/2024 12:47:59 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500028</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900032992</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SURYAVANSHI ROHINI RAJKUMAR KAVITA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">154.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">464</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2/28/2025 5:46:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2/28/2025 5:47:59 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500028</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900032992</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SURYAVANSHI ROHINI RAJKUMAR KAVITA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">144.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">422</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:52:31 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:53:57 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500042</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900062936</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SALUNKHE TEJAS SHAHAJI SHARADA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">174.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">526</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 2:20:43 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 3:46:13 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500042</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900062936</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SALUNKHE TEJAS SHAHAJI SHARADA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">164.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">511</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">11/24/2023 3:30:07 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500042</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900062936</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SALUNKHE TEJAS SHAHAJI SHARADA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">174.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">543</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:06:17 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500042</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900062936</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SALUNKHE TEJAS SHAHAJI SHARADA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">9.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">186.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">565</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:13:18 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:13:53 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500045</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900065946</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">NANDAN SULAKSHANA MANOHAR SHAKUNTALA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">118.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">365</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 2:20:43 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 3:46:13 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500045</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900065946</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">NANDAN SULAKSHANA MANOHAR SHAKUNTALA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">120.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">390</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/8/2024 6:01:24 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/8/2024 6:02:19 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500045</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900065946</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">NANDAN SULAKSHANA MANOHAR SHAKUNTALA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">140.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">417</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 2:10:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 2:10:42 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500045</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900065946</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">NANDAN SULAKSHANA MANOHAR SHAKUNTALA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">158.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">463</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:52:31 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500005</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900195687</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KHAN JUNED ABDUL HASAN RUKAIYA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester I (5011)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.60</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">152.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">471</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 2:20:43 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7/26/2023 3:46:13 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500005</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900195687</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KHAN JUNED ABDUL HASAN RUKAIYA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - F.Y. B.Sc. I.T. CBCS - Semester II (5012)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">154.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">456</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">11/24/2023 3:30:07 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500005</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900195687</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KHAN JUNED ABDUL HASAN RUKAIYA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.50</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">130.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">414</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/2/2024 11:29:13 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500005</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900195687</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KHAN JUNED ABDUL HASAN RUKAIYA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">146.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">455</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:13:18 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500008</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900262993</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">RAUL PRITESH VISHWANATH VAISHNAVI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">136.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">415</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:06:17 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:06:42 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500008</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2022027900262993</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">RAUL PRITESH VISHWANATH VAISHNAVI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.50</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">130.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">382</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">AB</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:44:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:45:59 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500013</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490192366</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">CHAVAN SATISH VISHWANATH JAYASHREE</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5.70</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">114.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">356</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 2:10:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 2:10:42 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500013</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490192366</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">CHAVAN SATISH VISHWANATH JAYASHREE</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">144.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">410</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:44:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:45:59 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500040</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490192397</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JAISWAR PRASHANT KUMAR RAJARAM SAVITRI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">140.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">420</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:06:17 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:06:42 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500040</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490192397</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">JAISWAR PRASHANT KUMAR RAJARAM SAVITRI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">144.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">444</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:44:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500041</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490192923</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KHATU KAVITA GANESH JYOTI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">138.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">423</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 2:10:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 2:10:42 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500041</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490192923</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KHATU KAVITA GANESH JYOTI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">156.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">459</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:52:31 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:53:57 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500025</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490192977</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHAIKH MANSOOR ABDUL RAUF KAUSAR</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">136.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">415</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 2:10:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500025</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490192977</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SHAIKH MANSOOR ABDUL RAUF KAUSAR</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">160.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">470</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:52:31 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500024</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490193033</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PANDEY KHUSHBU AVADESH RAGINI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.20</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">144.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">413</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/27/2024 12:54:09 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">5/27/2024 12:55:54 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500024</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490193033</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">PANDEY KHUSHBU AVADESH RAGINI</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8.30</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">166.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">498</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Outstanding</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:13:18 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:13:53 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500027</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490193087</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SURVE NITIN TUKARAM VANITA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">140.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">413</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">AB</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 2:10:01 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 2:10:42 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500027</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490193087</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">SURVE NITIN TUKARAM VANITA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">7.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">156.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">465</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Excellent</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:52:31 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">3/1/2025 10:53:57 AM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500020</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490193354</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KOLI KHUSHI AVINASH SANGEETA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester III (5023)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.80</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">136.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">415</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">P</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:06:17 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ashokn</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">10/14/2024 12:06:42 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+<ss:Row>
+<ss:Cell>
+<ss:Data ss:Type="String">279</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Centre for Distance And online Education, Mumbai</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T.(with Credits) - Distance Education - CBCS Pattern - T.Y. B.Sc. I.T. CBCS Sem VI (1S00266)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">1500020</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">2023016490193354</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">KOLI KHUSHI AVINASH SANGEETA</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">B.Sc. I.T. - Faculty of Science - S.Y. B.Sc. I.T. CBCS - Semester IV (5024)</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String" />
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">6.90</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">138.00</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">405</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">Very Good</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">ATKT</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:44:48 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">marutid</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">8/20/2025 3:45:59 PM</ss:Data>
+</ss:Cell>
+<ss:Cell>
+<ss:Data ss:Type="String">REsult Status Entry</ss:Data>
+</ss:Cell>
+</ss:Row>
+</ss:Table>
+</ss:Worksheet>
+</ss:Workbook>

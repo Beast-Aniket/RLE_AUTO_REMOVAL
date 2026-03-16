@@ -1,0 +1,26 @@
+*** TRF OF COLL,PP6,PP7
+**** SJK - 28/1/2015
+CLOS ALL
+CLEAR ALL
+CLEAR
+
+sele 1
+use BS6MRK.DBF
+index on SEAT_NO to seat1
+
+
+sele 2
+use BS6RR.DBF
+
+index on SEAT_NO to seat2
+
+
+set rela to SEAT_NO into a
+
+
+SET FILT TO (A->SEAT_NO=B->SEAT_NO) &&& .AND. A->ELGI#B->ELGI
+BROW FIEL A->SEAT_NO,B->SEAT_NO
+REPL ALL A->MAND_NO WITH B->MAND_NO
+REPL ALL A->MAND_STAT WITH B->MAND_STAT
+
+CLOS ALL
